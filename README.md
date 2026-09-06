@@ -1,38 +1,36 @@
 # Python Foundations
 
-A collection of Python practice work while learning the fundamentals and improving problem-solving skills.
+This repo contains the Python programs and exercises I’ve worked on while learning Python.
 
-## What's here
+I’m mainly using it to practice the basics, improve my logic, and keep track of my progress.
 
-- Python basics
+## Topics I’m practicing
+
+- Variables and data types
 - Strings and string methods
 - Indexing and slicing
-- String formatting and escape characters
 - Conditional statements
-- Loops
-- Functions, parameters, arguments, and return
+- For and while loops
+- Functions
 - Lists, tuples, sets, and dictionaries
-- Small practical exercises and projects
 
-## Projects
+## Project
 
 ### Student Analyzer
 
-A beginner Python project that takes student information and marks, then creates a simple performance report.
+A simple Python program that takes student details and marks and creates a student report.
 
 It includes:
 
-- Student information input
-- Name formatting and initials
-- Enrollment status
-- Subject mark search
-- Total and average marks
-- Highest and lowest marks
-- Top-performing subject
-- Grade calculation
-- Pass/eligibility status
-
-The project uses basic Python concepts rather than external libraries so the logic is easy to follow and practice.
+- Taking student information as input
+- Formatting names and finding initials
+- Checking enrollment status
+- Searching for a subject and its marks
+- Calculating total and average marks
+- Finding highest and lowest marks
+- Finding the top subject
+- Calculating grades
+- Checking student status
 
 Run it with:
 
@@ -40,12 +38,6 @@ Run it with:
 python student_analyzer.py
 ```
 
-## Other Practice
+## About
 
-### Dictionary Product Lookup
-
-An interactive dictionary exercise for storing product prices, searching for products, and adding a product when it is not found. It also includes a Windows text-to-speech experiment using `win32com.client`.
-
-## About this repository
-
-This is a learning repository, so the code will start simple and become more structured as I learn more Python. The goal is to understand the fundamentals by actually writing and improving programs instead of only studying syntax.
+This is a learning repository, so the code will start simple and improve as I learn more Python.
